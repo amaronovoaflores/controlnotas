@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Controlnotas</title>
+  <meta name="description" content="Lleva el control de tus notas, sabe si vas a aprobar y cuánto necesitas sacar en tu próxima evaluación." />
+  <meta name="theme-color" content="#6C5CE7" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app"></div>
+
+  <nav id="tabbar" class="tabbar" hidden>
+    <button class="tab" data-route="#/dashboard" aria-label="Inicio">
+      <span class="tab-icon">🏠</span><span>Inicio</span>
+    </button>
+    <button class="tab" data-route="#/malla" aria-label="Malla">
+      <span class="tab-icon">🗺️</span><span>Malla</span>
+    </button>
+    <button class="tab" data-route="#/ajustes" aria-label="Ajustes">
+      <span class="tab-icon">⚙️</span><span>Ajustes</span>
+    </button>
+  </nav>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
