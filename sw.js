@@ -1,4 +1,4 @@
-const CACHE_NAME = 'controlnotas-v11';
+const CACHE_NAME = 'controlnotas-v12';
 const APP_SHELL = [
   './',
   './index.html',
